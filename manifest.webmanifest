@@ -1,6 +1,6 @@
 {
-  "name": "NandoTeknik Kasir",
-  "short_name": "Kasir NT",
+  "name": "Nando Kasir PWA",
+  "short_name": "Nando Kasir PWA",
   "description": "Input nota yang dibawa sales",
   "start_url": "./",
   "scope": "./",
